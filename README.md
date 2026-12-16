@@ -31,6 +31,8 @@ whose 2026 topic was a fall-detection and vital-monitoring wearable for
 elderly care that works without external cloud dependency. Jury, judging
 criteria and who did what: [`docs/COMPETITION.md`](docs/COMPETITION.md).
 
+[View the first-prize diploma and Tudor Baranai's participation certificate](docs/COMPETITION.md#diplomas).
+
 ## The system in one diagram
 
 ```mermaid
