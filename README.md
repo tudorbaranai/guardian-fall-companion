@@ -31,6 +31,10 @@ whose 2026 topic was a fall-detection and vital-monitoring wearable for
 elderly care that works without external cloud dependency. Jury, judging
 criteria and who did what: [`docs/COMPETITION.md`](docs/COMPETITION.md).
 
+<p align="center">
+  <a href="#user-content-competition-diplomas">View the first-place diploma</a>
+</p>
+
 ## The system in one diagram
 
 ```mermaid
@@ -156,7 +160,7 @@ work.
 - **Best-effort email notifications** via Resend (`/api/notify`); logs and
   returns success in demo mode when no API key is set
 
-## The AI — trained on the actual wearable
+## The AI — trained on the wearable device
 
 Both Edge Impulse impulses were trained by **Tudor Baranai** on data
 captured on the production wearable (same MPU6050, same strap, same ±16 g
@@ -231,6 +235,24 @@ pio device monitor                    # serial @ 115200
 | **Robu Gabriel-Lucian** | Firmware ([`firmware/`](firmware/) · [upstream repo](https://github.com/RobuGabrie/esp32-fall-detection)) — three-gate detection pipeline, FreeRTOS architecture, BLE protocol, OLED UI | Edge Impulse model training (with Tudor) |
 | **Casciuc Stanislav** ("Stas") | Hardware — wiring, sensor integration, electrical bring-up | Supabase schema (with Tudor) |
 | **Victor Covaliov** | Industrial design — 3D-printed wearable enclosure | Hardware assembly |
+
+<details>
+<summary>Competition diplomas</summary>
+
+<a name="competition-diplomas"></a>
+
+<table>
+  <tr>
+    <th scope="col">Team first-prize diploma</th>
+    <th scope="col">Tudor Baranai’s participation certificate</th>
+  </tr>
+  <tr>
+    <td width="50%"><a href="docs/awards/hard-and-soft-2026-first-prize.jpg"><img src="docs/awards/hard-and-soft-2026-first-prize.jpg" width="440" alt="HARD &amp; SOFT Suceava 2026 first-prize diploma awarded to team Suceava 2"></a></td>
+    <td width="50%"><a href="docs/awards/hard-and-soft-2026-tudor-baranai-participation.jpg"><img src="docs/awards/hard-and-soft-2026-tudor-baranai-participation.jpg" width="440" alt="HARD &amp; SOFT Suceava 2026 participation certificate awarded to Tudor Baranai"></a></td>
+  </tr>
+</table>
+
+</details>
 
 ## Known limitations
 
