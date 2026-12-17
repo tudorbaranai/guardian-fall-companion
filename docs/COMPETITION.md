@@ -10,16 +10,6 @@ real-world conditions, **without external cloud dependency**.
 
 Team **Sudo** (Suceava 2) took **1st place out of 16 teams**.
 
-## Diplomas
-
-### First-prize diploma
-
-<a href="awards/hard-and-soft-2026-first-prize.jpg"><img src="awards/hard-and-soft-2026-first-prize.jpg" width="720" alt="HARD & SOFT Suceava 2026 first-prize diploma awarded to team Suceava 2"></a>
-
-### Tudor Baranai's participation certificate
-
-<a href="awards/hard-and-soft-2026-tudor-baranai-participation.jpg"><img src="awards/hard-and-soft-2026-tudor-baranai-participation.jpg" width="720" alt="HARD & SOFT Suceava 2026 participation certificate awarded to Tudor Baranai of Suceava 2"></a>
-
 ## Jury
 
 An international panel chaired by Vlad Voiculescu (Cognizant Mobility,
