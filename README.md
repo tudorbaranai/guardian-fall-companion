@@ -160,7 +160,7 @@ work.
 - **Best-effort email notifications** via Resend (`/api/notify`); logs and
   returns success in demo mode when no API key is set
 
-## The AI — trained on the actual wearable
+## The AI — trained on the wearable device
 
 Both Edge Impulse impulses were trained by **Tudor Baranai** on data
 captured on the production wearable (same MPU6050, same strap, same ±16 g
